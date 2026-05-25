@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мария Иванова — фотограф · Москва</title>
+  <meta name="description" content="Мария Иванова — фотограф из Москвы. Свадебная, семейная и предметная съёмка. Портфолио, пакеты, бронирование даты." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="preload" as="image" href="https://picsum.photos/seed/hero-1/1920/1280" />
+
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://mariaivanova.example/#person",
+        "name": "Мария Иванова",
+        "jobTitle": "Фотограф",
+        "address": { "@type": "PostalAddress", "addressLocality": "Москва", "addressCountry": "RU" },
+        "image": "https://picsum.photos/seed/about-portrait/800/1000",
+        "sameAs": [
+          "https://instagram.com/mariaivanova",
+          "https://t.me/mariaivanova"
+        ],
+        "knowsAbout": ["Свадебная фотография", "Семейная фотография", "Предметная фотография"]
+      },
+      {
+        "@type": "Photograph",
+        "name": "Портфолио Марии Ивановой",
+        "creator": { "@id": "https://mariaivanova.example/#person" },
+        "image": [
+          "https://picsum.photos/seed/wed-1/1200/1500",
+          "https://picsum.photos/seed/fam-1/1200/1500",
+          "https://picsum.photos/seed/prod-1/1200/1500"
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo">Мария Иванова</a>
+  <nav class="nav__links">
+    <a href="#portfolio">Портфолио</a>
+    <a href="#about">Обо мне</a>
+    <a href="#packages">Пакеты</a>
+    <a href="#process">Процесс</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Контакты</a>
+  </nav>
+  <button class="nav__burger" aria-label="Открыть меню" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top" aria-label="Главный экран">
+  <div class="hero__slider" data-slider>
+    <div class="hero__slide is-active" data-slide>
+      <img
+        src="https://picsum.photos/seed/hero-1/1920/1280"
+        srcset="https://picsum.photos/seed/hero-1/960/640 960w, https://picsum.photos/seed/hero-1/1920/1280 1920w, https://picsum.photos/seed/hero-1/2560/1707 2560w"
+        sizes="100vw"
+        alt="Свадебная съёмка — кадр на закате"
+        fetchpriority="high"
+      />
+    </div>
+    <div class="hero__slide" data-slide>
+      <img
+        src="https://picsum.photos/seed/hero-2/1920/1280"
+        srcset="https://picsum.photos/seed/hero-2/960/640 960w, https://picsum.photos/seed/hero-2/1920/1280 1920w"
+        sizes="100vw"
+        alt="Семейная фотосессия в саду"
+        loading="lazy"
+      />
+    </div>
+    <div class="hero__slide" data-slide>
+      <img
+        src="https://picsum.photos/seed/hero-3/1920/1280"
+        srcset="https://picsum.photos/seed/hero-3/960/640 960w, https://picsum.photos/seed/hero-3/1920/1280 1920w"
+        sizes="100vw"
+        alt="Предметная съёмка украшений"
+        loading="lazy"
+      />
+    </div>
+    <div class="hero__slide" data-slide>
+      <img
+        src="https://picsum.photos/seed/hero-4/1920/1280"
+        srcset="https://picsum.photos/seed/hero-4/960/640 960w, https://picsum.photos/seed/hero-4/1920/1280 1920w"
+        sizes="100vw"
+        alt="Свадебная пара у окна"
+        loading="lazy"
+      />
+    </div>
+    <div class="hero__slide" data-slide>
+      <img
+        src="https://picsum.photos/seed/hero-5/1920/1280"
+        srcset="https://picsum.photos/seed/hero-5/960/640 960w, https://picsum.photos/seed/hero-5/1920/1280 1920w"
+        sizes="100vw"
+        alt="Lifestyle-портрет"
+        loading="lazy"
+      />
+    </div>
+  </div>
+
+  <div class="hero__overlay"></div>
+
+  <div class="hero__copy">
+    <p class="hero__eyebrow">Фотограф · Москва</p>
+    <h1 class="hero__title">Мария Иванова</h1>
+    <p class="hero__sub">Свадебная · семейная · предметная съёмка</p>
+    <a href="#portfolio" class="btn btn--primary">Посмотреть портфолио</a>
+  </div>
+
+  <div class="hero__dots" data-dots aria-label="Навигация по слайдам">
+    <button class="hero__dot is-active" aria-label="Слайд 1" data-go="0"></button>
+    <button class="hero__dot" aria-label="Слайд 2" data-go="1"></button>
+    <button class="hero__dot" aria-label="Слайд 3" data-go="2"></button>
+    <button class="hero__dot" aria-label="Слайд 4" data-go="3"></button>
+    <button class="hero__dot" aria-label="Слайд 5" data-go="4"></button>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="section" id="portfolio">
+  <div class="section__head">
+    <p class="eyebrow">Работы</p>
+    <h2 class="section__title">Портфолио</h2>
+  </div>
+
+  <div class="filters" role="tablist" aria-label="Категории портфолио">
+    <button class="filters__btn is-active" data-filter="all" role="tab" aria-selected="true">Все</button>
+    <button class="filters__btn" data-filter="wedding" role="tab" aria-selected="false">Свадьбы</button>
+    <button class="filters__btn" data-filter="family" role="tab" aria-selected="false">Семейные</button>
+    <button class="filters__btn" data-filter="product" role="tab" aria-selected="false">Предметные</button>
+    <button class="filters__btn" data-filter="portrait" role="tab" aria-selected="false">Портреты</button>
+  </div>
+
+  <div class="masonry" id="masonry"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="section section--about" id="about">
+  <div class="about">
+    <div class="about__photo">
+      <img
+        src="https://picsum.photos/seed/about-portrait/800/1000"
+        srcset="https://picsum.photos/seed/about-portrait/400/500 400w, https://picsum.photos/seed/about-portrait/800/1000 800w, https://picsum.photos/seed/about-portrait/1200/1500 1200w"
+        sizes="(max-width: 768px) 80vw, 40vw"
+        alt="Мария Иванова — фотограф, портрет"
+        loading="lazy"
+      />
+    </div>
+    <div class="about__text">
+      <p class="eyebrow">Обо мне</p>
+      <h2 class="section__title">Снимаю с 2014 года</h2>
+
+      <p>Я выросла в семье, где плёночная мыльница всегда лежала на подоконнике. Сначала снимала папоротник во дворе, потом одноклассников на выпускном. К двадцати годам поняла, что без камеры в руках мне неуютно — и пошла учиться по-настоящему.</p>
+
+      <p>За десять лет в профессии у меня собрался свой почерк: тихий свет, минимум постановки, бережное отношение к героям. Не люблю натянутые улыбки и шаблонные позы — мне интересно ловить настоящее. Иногда это смех, иногда взгляд в окно за пять минут до церемонии.</p>
+
+      <p>Сейчас работаю в трёх жанрах: свадьбы, семейные сессии и предметная съёмка для брендов. Это разные ритмы, но логика одна — рассказать историю через свет и детали.</p>
+
+      <p>Живу в Москве, выезжаю по России и за границу. Радуюсь, когда клиенты приходят за вторым альбомом через пару лет — для меня это лучший знак, что всё было не зря.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGES -->
+<section class="section section--dark" id="packages">
+  <div class="section__head">
+    <p class="eyebrow">Тарифы</p>
+    <h2 class="section__title">Пакеты съёмок</h2>
+  </div>
+
+  <div class="packages">
+    <article class="pkg">
+      <header class="pkg__head">
+        <h3 class="pkg__name">Lite</h3>
+        <p class="pkg__price">от 25 000 ₽</p>
+      </header>
+      <ul class="pkg__list">
+        <li><b>2 часа</b> съёмки</li>
+        <li><b>1 локация</b></li>
+        <li><b>40+ фото</b> в полной обработке</li>
+        <li>Готовность за 14 дней</li>
+        <li>Онлайн-галерея</li>
+      </ul>
+      <a href="#contact" class="btn btn--ghost">Забронировать</a>
+    </article>
+
+    <article class="pkg pkg--featured">
+      <header class="pkg__head">
+        <p class="pkg__badge">Чаще всего выбирают</p>
+        <h3 class="pkg__name">Story</h3>
+        <p class="pkg__price">от 55 000 ₽</p>
+      </header>
+      <ul class="pkg__list">
+        <li><b>4 часа</b> съёмки</li>
+        <li><b>2 локации</b></li>
+        <li><b>100+ фото</b> в полной обработке</li>
+        <li>10 фото с глубокой ретушью</li>
+        <li>Готовность за 10 дней</li>
+        <li>Печатный мини-альбом 15×20</li>
+      </ul>
+      <a href="#contact" class="btn btn--primary">Забронировать</a>
+    </article>
+
+    <article class="pkg">
+      <header class="pkg__head">
+        <h3 class="pkg__name">Full Day</h3>
+        <p class="pkg__price">от 110 000 ₽</p>
+      </header>
+      <ul class="pkg__list">
+        <li><b>До 10 часов</b> съёмки</li>
+        <li><b>Любые локации</b> в пределах города</li>
+        <li><b>300+ фото</b> в полной обработке</li>
+        <li>30 фото с глубокой ретушью</li>
+        <li>Готовность за 21 день</li>
+        <li>Альбом 25×30 в кожаном переплёте</li>
+        <li>Слайд-шоу-ролик 1 мин</li>
+      </ul>
+      <a href="#contact" class="btn btn--ghost">Забронировать</a>
+    </article>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="section" id="process">
+  <div class="section__head">
+    <p class="eyebrow">Как мы работаем</p>
+    <h2 class="section__title">Процесс</h2>
+  </div>
+
+  <ol class="process">
+    <li class="process__step">
+      <span class="process__num">01</span>
+      <h3 class="process__title">Заявка</h3>
+      <p>Заполняете форму или пишете в мессенджер. Я отвечаю в течение 24 часов — обсуждаем дату, формат, ваши пожелания.</p>
+    </li>
+    <li class="process__step">
+      <span class="process__num">02</span>
+      <h3 class="process__title">Бронь даты</h3>
+      <p>Подписываем договор, вы вносите предоплату 30%. Дата ваша — я не беру в этот день других клиентов.</p>
+    </li>
+    <li class="process__step">
+      <span class="process__num">03</span>
+      <h3 class="process__title">Съёмка</h3>
+      <p>Встречаемся, снимаем по плану и спонтанно. Я подсказываю по позам и свету — без напряга, в вашем ритме.</p>
+    </li>
+    <li class="process__step">
+      <span class="process__num">04</span>
+      <h3 class="process__title">Готовые фото</h3>
+      <p>Через 10–21 день вы получаете онлайн-галерею. Скачиваете в полном разрешении, делитесь ссылкой с близкими.</p>
+    </li>
+  </ol>
+</section>
+
+<!-- FAQ -->
+<section class="section section--narrow" id="faq">
+  <div class="section__head">
+    <p class="eyebrow">Вопросы</p>
+    <h2 class="section__title">FAQ</h2>
+  </div>
+
+  <div class="faq">
+    <details class="faq__item">
+      <summary>Сколько ждать готовые фото?</summary>
+      <p>Семейная сессия — 10 дней, свадьба — 21 день, предметная съёмка — 7 дней. В сезон (май–сентябрь) сроки могут увеличиться на 3–5 дней — обязательно предупрежу заранее.</p>
+    </details>
+
+    <details class="faq__item">
+      <summary>Нужна ли предоплата?</summary>
+      <p>Да, 30% от стоимости пакета. Это бронь даты — после неё я не принимаю других клиентов на это время. Остаток — в день съёмки наличными или переводом.</p>
+    </details>
+
+    <details class="faq__item">
+      <summary>Что если будет плохая погода?</summary>
+      <p>Для уличных сессий мы заранее обсуждаем «план Б» — крытую локацию или перенос. Перенос даты бесплатный, если предупредить за 24 часа. Дождь — часто красивее солнца, не бойтесь его.</p>
+    </details>
+
+    <details class="faq__item">
+      <summary>Делаете ли глубокую ретушь?</summary>
+      <p>Все фото в галерее проходят базовую цветокоррекцию и кадрирование. Глубокая ретушь (кожа, фигура, замена фона) — отдельно: 1500 ₽ за фото или включена в пакеты Story и Full Day.</p>
+    </details>
+
+    <details class="faq__item">
+      <summary>Можно ли получить исходники (RAW)?</summary>
+      <p>Нет, исходники я не передаю — это часть авторской работы. На выходе вы получаете полностью обработанные JPEG в максимальном разрешении.</p>
+    </details>
+
+    <details class="faq__item">
+      <summary>Выезжаете в другие города?</summary>
+      <p>Да, по всей России и за границу. Перелёт, проживание и трансфер — за ваш счёт. Для съёмок дальше 100 км от Москвы делаю скидку 10% на пакет.</p>
+    </details>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section section--dark" id="contact">
+  <div class="section__head">
+    <p class="eyebrow">Связаться</p>
+    <h2 class="section__title">Забронировать дату</h2>
+    <p class="section__lead">Расскажите коротко о съёмке — я отвечу в течение 24 часов и пришлю подробное предложение.</p>
+  </div>
+
+  <div class="contact">
+    <form class="form" id="bookForm" novalidate>
+      <div class="form__row">
+        <label class="form__field">
+          <span>Имя</span>
+          <input type="text" name="name" required autocomplete="name" />
+        </label>
+        <label class="form__field">
+          <span>Телефон или e-mail</span>
+          <input type="text" name="contact" required autocomplete="email" />
+        </label>
+      </div>
+
+      <div class="form__row">
+        <label class="form__field">
+          <span>Тип съёмки</span>
+          <select name="type" required>
+            <option value="">Выберите…</option>
+            <option>Свадьба</option>
+            <option>Семейная сессия</option>
+            <option>Предметная съёмка</option>
+            <option>Портрет / lifestyle</option>
+            <option>Другое</option>
+          </select>
+        </label>
+        <label class="form__field">
+          <span>Желаемая дата</span>
+          <input type="date" name="date" required />
+        </label>
+      </div>
+
+      <label class="form__field">
+        <span>Комментарий</span>
+        <textarea name="message" rows="4" placeholder="Локация, формат, ваши идеи — что считаете важным."></textarea>
+      </label>
+
+      <button type="submit" class="btn btn--primary btn--block">Отправить заявку</button>
+      <p class="form__status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+
+    <aside class="contact__side">
+      <p class="contact__label">Прямые контакты</p>
+      <a href="https://t.me/mariaivanova" class="contact__link">Telegram → @mariaivanova</a>
+      <a href="https://wa.me/79991234567" class="contact__link">WhatsApp → +7 999 123-45-67</a>
+      <a href="mailto:hello@mariaivanova.ru" class="contact__link">hello@mariaivanova.ru</a>
+
+      <p class="contact__label contact__label--mt">Студия</p>
+      <p class="contact__addr">Москва, Большой Гнездниковский пер. 10<br/>По записи</p>
+    </aside>
+  </div>
+</section>
+
+<!-- INSTAGRAM (опционально) -->
+<section class="section section--ig" id="instagram">
+  <div class="section__head">
+    <p class="eyebrow">Instagram</p>
+    <h2 class="section__title">@mariaivanova</h2>
+    <p class="section__lead">Свежие кадры — каждую неделю.</p>
+  </div>
+
+  <div class="ig">
+    <a class="ig__cell" href="https://instagram.com/mariaivanova" target="_blank" rel="noopener"><img loading="lazy" src="https://picsum.photos/seed/ig-1/600/600" alt="Instagram кадр 1" /></a>
+    <a class="ig__cell" href="https://instagram.com/mariaivanova" target="_blank" rel="noopener"><img loading="lazy" src="https://picsum.photos/seed/ig-2/600/600" alt="Instagram кадр 2" /></a>
+    <a class="ig__cell" href="https://instagram.com/mariaivanova" target="_blank" rel="noopener"><img loading="lazy" src="https://picsum.photos/seed/ig-3/600/600" alt="Instagram кадр 3" /></a>
+    <a class="ig__cell" href="https://instagram.com/mariaivanova" target="_blank" rel="noopener"><img loading="lazy" src="https://picsum.photos/seed/ig-4/600/600" alt="Instagram кадр 4" /></a>
+    <a class="ig__cell" href="https://instagram.com/mariaivanova" target="_blank" rel="noopener"><img loading="lazy" src="https://picsum.photos/seed/ig-5/600/600" alt="Instagram кадр 5" /></a>
+    <a class="ig__cell" href="https://instagram.com/mariaivanova" target="_blank" rel="noopener"><img loading="lazy" src="https://picsum.photos/seed/ig-6/600/600" alt="Instagram кадр 6" /></a>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>© 2026 Мария Иванова · фотограф</p>
+  <p>Москва · <a href="mailto:hello@mariaivanova.ru">hello@mariaivanova.ru</a></p>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lb" id="lightbox" aria-hidden="true" role="dialog" aria-label="Просмотр фото">
+  <button class="lb__close" aria-label="Закрыть (Esc)">×</button>
+  <button class="lb__nav lb__nav--prev" aria-label="Предыдущее фото (←)">‹</button>
+  <button class="lb__nav lb__nav--next" aria-label="Следующее фото (→)">›</button>
+  <figure class="lb__figure">
+    <img class="lb__img" alt="" />
+    <figcaption class="lb__caption"></figcaption>
+  </figure>
+  <p class="lb__counter"></p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
